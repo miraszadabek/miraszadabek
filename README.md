@@ -16,4 +16,4 @@ Most of my work is in Python: data analysis, deep learning for time series and t
 
 **Tools:** Python · pandas · NumPy · scikit-learn · PyTorch · TensorFlow/Keras · Hugging Face · LangChain · Streamlit · Flask · Git
 
-**Languages:** Russian, English
+**Languages:** Kazakh, Russian, English
