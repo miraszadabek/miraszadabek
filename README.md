@@ -1,6 +1,6 @@
 ### Hi, I'm Miras
 
-Data science / AI student at Woosong University (Korea), from Kazakhstan. Interested in data analytics and applied machine learning.
+Data analyst with an M.S. in AI & Big Data from Woosong University (Korea), from Kazakhstan. Interested in data analytics and applied machine learning.
 
 Most of my work is in Python: data analysis, deep learning for time series and text, and small apps to show the results.
 
@@ -17,3 +17,5 @@ Most of my work is in Python: data analysis, deep learning for time series and t
 **Tools:** Python · pandas · NumPy · scikit-learn · PyTorch · TensorFlow/Keras · Hugging Face · LangChain · Streamlit · Flask · Git
 
 **Languages:** Kazakh, Russian, English
+
+**Contact:** [LinkedIn](https://www.linkedin.com/in/miras-zadabek/)
